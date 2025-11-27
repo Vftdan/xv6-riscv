@@ -111,7 +111,7 @@ timervec:
 
         # raise a supervisor software interrupt.
 	li a1, 2
-        csrw sip, a1
+        csrs sip, a1
 
         ld a3, 16(a0)
         ld a2, 8(a0)
